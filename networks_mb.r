@@ -128,6 +128,11 @@ nodes <- nodes %>%
 #  collection = "Interacciones MAGs-BGCs")
 
 ### Sub y sobre abundancia productos BGCs  ----
+
+# see in rep bgcs if there is a tie between products for most of the gccs
+
+# also asign the prodcuts (exemple terpene;betalactone;T3PKs) as go therms ?
+
 universo <- rep_bgcs %>%
   ungroup() %>%
   rename(product = rep_bgc) %>%
